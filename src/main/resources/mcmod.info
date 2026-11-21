@@ -1,0 +1,10 @@
+[
+  {
+    "modid": "cleanprojectiles",
+    "name": "Clean Projectiles",
+    "description": "Blazes can't shoot fire charges, and arrows and snowballs are never rendered.",
+    "version": "1.0.0",
+    "mcversion": "1.8.9",
+    "authorList": []
+  }
+]
